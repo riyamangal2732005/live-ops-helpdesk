@@ -1,0 +1,142 @@
+[
+  {
+    "id": "114",
+    "customer": "abc",
+    "issue": "UI not updating",
+    "status": "In Progress",
+    "priority": "High",
+    "assignedTo": "manish jain",
+    "notes": "Issue has been resolved successfully",
+    "lockedBy": null
+  },
+  {
+    "id": "113",
+    "customer": "abc company",
+    "issue": "login issue",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignedTo": "michael",
+    "notes": "",
+    "lockedBy": null
+  },
+  {
+    "id": "112",
+    "customer": "riya",
+    "issue": "login",
+    "status": "Open",
+    "priority": "Medium",
+    "assignedTo": "jack",
+    "notes": "",
+    "lockedBy": null
+  },
+  {
+    "id": "111",
+    "customer": "Telecom",
+    "issue": "button is not working",
+    "status": "Open",
+    "priority": "Medium",
+    "assignedTo": "mr alex",
+    "notes": "nothing",
+    "lockedBy": null
+  },
+  {
+    "id": "110",
+    "customer": "Express Corp.",
+    "issue": "Cards issue",
+    "status": "Open",
+    "priority": "Medium",
+    "assignedTo": "mr jack",
+    "notes": "nothing",
+    "lockedBy": null
+  },
+  {
+    "id": "109",
+    "customer": "Star company",
+    "issue": "content is not getting updated",
+    "status": "Open",
+    "priority": "Critical",
+    "assignedTo": "ms Sakshi",
+    "notes": "nothing",
+    "lockedBy": null
+  },
+  {
+    "id": "108",
+    "customer": "Acme Corp",
+    "issue": "Users unable to login to dashboard",
+    "status": "Open",
+    "priority": "High",
+    "assignedTo": "Sarah Johnson",
+    "notes": "Multiple login failures reported",
+    "lockedBy": null
+  },
+  {
+    "id": "107",
+    "customer": "NovaTech",
+    "issue": "Payment API returning 500 error",
+    "status": "In Progress",
+    "priority": "Critical",
+    "assignedTo": "Michael Chen",
+    "notes": "Issue started after latest deployment",
+    "lockedBy": null
+  },
+  {
+    "id": "106",
+    "customer": "CloudSync Ltd",
+    "issue": "Email notifications not sending",
+    "status": "Resolved",
+    "priority": "Medium",
+    "assignedTo": "Emma Davis",
+    "notes": "SMTP configuration corrected",
+    "lockedBy": null
+  },
+  {
+    "id": "105",
+    "customer": "ByteForge",
+    "issue": "Database backup failed overnight",
+    "status": "Open",
+    "priority": "High",
+    "assignedTo": "Alex Turner",
+    "notes": "Disk space issue suspected",
+    "lockedBy": null
+  },
+  {
+    "id": "104",
+    "customer": "SkyNet Systems",
+    "issue": "Mobile app crashing on startup",
+    "status": "In Progress",
+    "priority": "Critical",
+    "assignedTo": "Sophia Lee",
+    "notes": "Android devices mainly affected",
+    "lockedBy": null
+  },
+  {
+    "id": "103",
+    "customer": "DevCore",
+    "issue": "Slow loading on analytics dashboard",
+    "status": "Open",
+    "priority": "Low",
+    "assignedTo": "Daniel Kim",
+    "notes": "Possible query optimization needed",
+    "lockedBy": null
+  },
+  {
+    "id": "102",
+    "customer": "TechFlow",
+    "issue": "Webhook events not triggering",
+    "status": "Open",
+    "priority": "Medium",
+    "assignedTo": "Olivia Brown",
+    "notes": "Issue intermittent",
+    "lockedBy": null
+  },
+  {
+    "id": "101",
+    "customer": "QuantumSoft",
+    "issue": "File uploads failing for PDFs",
+    "status": "Resolved",
+    "priority": "Medium",
+    "assignedTo": "James Wilson",
+    "notes": "MIME type validation fixed",
+    "lockedBy": null
+  }
+]
